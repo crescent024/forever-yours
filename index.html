@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forever Yours ❤️</title>
+
+
+    <!-- FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ===========================
+     PASSWORD PAGE
+=========================== -->
+
+
+<div id="passwordPage" class="page">
+
+
+    <div class="password-container">
+
+
+        <h1>Enter Code</h1>
+
+
+        <div class="heart-display">
+
+            <div class="heart-slot"></div>
+            <div class="heart-slot"></div>
+            <div class="heart-slot"></div>
+            <div class="heart-slot"></div>
+
+        </div>
+
+
+
+        <p class="hint">
+            Hint: The day you finally said "YES" to me.
+        </p>
+
+
+
+        <div class="keypad-frame">
+
+
+            <div class="keypad">
+
+
+                <button onclick="pressKey('1')">1</button>
+                <button onclick="pressKey('2')">2</button>
+                <button onclick="pressKey('3')">3</button>
+
+
+                <button onclick="pressKey('4')">4</button>
+                <button onclick="pressKey('5')">5</button>
+                <button onclick="pressKey('6')">6</button>
+
+
+                <button onclick="pressKey('7')">7</button>
+                <button onclick="pressKey('8')">8</button>
+                <button onclick="pressKey('9')">9</button>
+
+
+                <button onclick="deleteKey()">⌫</button>
+                <button onclick="pressKey('0')">0</button>
+                <button onclick="deleteKey()">DEL</button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- ===========================
+     ENVELOPE PAGE
+=========================== -->
+
+
+<div id="envelopePage" class="page" style="display:none;">
+
+
+
+    <div id="flowerBurst"></div>
+
+    <div id="flowerCurtain"></div>
+
+
+
+
+    <h1 class="mail-title">
+
+        A Love Letter From Your Lover
+
+    </h1>
+
+
+
+
+
+    <div class="envelope-container">
+
+
+
+        <img
+        src="assets/envelope/envelope.png"
+        class="envelope-image"
+        alt="Envelope">
+
+
+
+        <img
+        src="assets/envelope/wax.png"
+        class="wax-seal"
+        id="waxSeal"
+        alt="Wax Seal"
+        onclick="openEnvelope()">
+
+
+
+    </div>
+
+
+
+
+
+    <p class="open-text">
+
+        Click the wax to open
+
+    </p>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ===========================
+     ABOUT YOU PAGE
+=========================== -->
+
+
+<div id="aboutPage" class="page" style="display:none;">
+
+
+
+    <h1 class="about-title">
+
+        All about Us.
+
+    </h1>
+
+
+
+
+
+    <div class="about-buttons">
+
+
+
+
+
+        <div class="about-card" onclick="openFlowers()">
+
+
+
+            <img
+            src="assets/icons/flowers.png"
+            alt="Flowers">
+
+
+
+            <p>
+
+                Flowers
+
+            </p>
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="about-card" onclick="openMemories()">
+
+
+
+            <img
+            src="assets/icons/memories.png"
+            alt="Memories">
+
+
+
+            <p>
+
+                Memories
+
+            </p>
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="about-card" onclick="openSongs()">
+
+
+
+            <img
+            src="assets/icons/songs.png"
+            alt="Songs">
+
+
+
+            <p>
+
+                Songs
+
+            </p>
+
+
+
+        </div>
+
+
+
+
+
+    </div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
